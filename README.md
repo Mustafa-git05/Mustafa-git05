@@ -100,7 +100,7 @@ Hi, I'm Mustafa, a Computer Engineer. I'm interested in the full stack, from dev
 <a href="https://www.linkedin.com/in/mustafa-al-abdullah"><img src="https://img.shields.io/badge/LinkedIn-f2b85c?style=for-the-badge" alt="LinkedIn"></a>
 
 <p align="center">
-  <img src="images/runner.svg" alt="A little robot with a chip for a body runs along a circuit board, jumping over parts and collecting ones and zeros" width="100%">
+  <img src="images/chippy.svg" alt="Chippy, a little robot with a chip for a body, flies through space on rocket boots, waving and collecting ones and zeros" width="100%">
 </p>
 
 My pinned projects are just below.
