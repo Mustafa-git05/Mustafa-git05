@@ -2,63 +2,68 @@
   <img src="images/banner.svg" alt="Mustafa Al-Abdullah, Computer Engineering student at AUS. A chip sends signals to embedded, AI, security and hardware." width="100%">
 </p>
 
-Hi, I'm Mustafa. I study Computer Engineering at the American University of Sharjah, and I like projects where code meets something real: a rover, a laser blaster, a camera on a helmet.
+Hi, I'm Mustafa. I study Computer Engineering at the American University of Sharjah. I like working where software meets hardware, from microcontrollers and digital design to AI and security.
 
-## Featured projects
+## Tech stack
 
-<a href="https://github.com/MASAR-AUS/SAQR"><img src="https://raw.githubusercontent.com/MASAR-AUS/SAQR/main/docs/readme/visor.svg" alt="Animation of the SAQR helmet camera scanning aircraft skin and naming the damage it sees" width="100%"></a>
+**Languages**
 
-**[SAQR](https://github.com/MASAR-AUS/SAQR)** is a helmet camera that spots damage on aircraft and says when it isn't sure. It's my team's senior design project, with Gulf Aircraft & Engineering Services as industry partner. **[Try the live dashboard](https://masar-aus.github.io/SAQR/)**
+<p>
+  <img src="https://img.shields.io/badge/C-1b4a43?style=for-the-badge&amp;logo=c&amp;logoColor=f2b85c" alt="C">
+  <img src="https://img.shields.io/badge/C%2B%2B-1b4a43?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=f2b85c" alt="C++">
+  <img src="https://img.shields.io/badge/Python-1b4a43?style=for-the-badge&amp;logo=python&amp;logoColor=f2b85c" alt="Python">
+  <img src="https://img.shields.io/badge/Java-1b4a43?style=for-the-badge&amp;logo=openjdk&amp;logoColor=f2b85c" alt="Java">
+  <img src="https://img.shields.io/badge/Verilog-1b4a43?style=for-the-badge" alt="Verilog">
+  <img src="https://img.shields.io/badge/SQL-1b4a43?style=for-the-badge" alt="SQL">
+</p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Mustafa-git05/Gesture-Rover"><img src="https://raw.githubusercontent.com/Mustafa-git05/Gesture-Rover/main/images/clip_steering.webp" alt="The rover turning as the wrist rolls" width="100%"></a><br>
-      <b><a href="https://github.com/Mustafa-git05/Gesture-Rover">Gesture Rover</a></b><br>
-      A rover you drive with a sensor glove. It stops itself at walls or if it loses the glove.<br>
-      <sub>STM32 | FreeRTOS | ESP32 | C</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Mustafa-git05/Laser-Royale"><img src="https://raw.githubusercontent.com/Mustafa-git05/Laser-Royale/main/docs/images/laser_royale_battle.svg" alt="Animation of two players trading laser shots while a scoreboard updates" width="100%"></a><br>
-      <b><a href="https://github.com/Mustafa-git05/Laser-Royale">Laser Royale</a></b><br>
-      Two-player wireless laser tag with real blasters and a live scoreboard.<br>
-      <sub>Arduino | ZigBee | Java</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <a href="https://github.com/COE444-Course-Project/Agentic-ASM"><img src="https://raw.githubusercontent.com/COE444-Course-Project/Agentic-ASM/main/docs/readme/closed_loop.svg" alt="Animation of the attack and defend loop running on a growing API" width="100%"></a><br>
-      <b><a href="https://github.com/COE444-Course-Project/Agentic-ASM">Agentic ASM</a></b><br>
-      One agent attacks a growing API, another fixes what it finds and proves the fix works.<br>
-      <sub>Python | FastAPI | LangGraph | Docker</sub>
-    </td>
-    <td valign="top">
-      <a href="https://github.com/Mustafa-git05/Ghazal-Bottleneck-Detector"><img src="https://raw.githubusercontent.com/Mustafa-git05/Ghazal-Bottleneck-Detector/main/docs/images/bottleneck.svg" alt="Animation of work getting stuck at one step of a process" width="100%"></a><br>
-      <b><a href="https://github.com/Mustafa-git05/Ghazal-Bottleneck-Detector">Ghazal</a></b><br>
-      A hackathon model that finds where a process gets stuck and forecasts delays.<br>
-      <sub>Python | scikit-learn | pandas</sub>
-    </td>
-  </tr>
-</table>
+**Embedded**
 
-## More projects
+<p>
+  <img src="https://img.shields.io/badge/STM32-1b4a43?style=for-the-badge&amp;logo=stmicroelectronics&amp;logoColor=f2b85c" alt="STM32">
+  <img src="https://img.shields.io/badge/ESP32-1b4a43?style=for-the-badge&amp;logo=espressif&amp;logoColor=f2b85c" alt="ESP32">
+  <img src="https://img.shields.io/badge/Arduino-1b4a43?style=for-the-badge&amp;logo=arduino&amp;logoColor=f2b85c" alt="Arduino">
+  <img src="https://img.shields.io/badge/Raspberry%20Pi-1b4a43?style=for-the-badge&amp;logo=raspberrypi&amp;logoColor=f2b85c" alt="Raspberry Pi">
+  <img src="https://img.shields.io/badge/FreeRTOS-1b4a43?style=for-the-badge" alt="FreeRTOS">
+  <img src="https://img.shields.io/badge/ESP--NOW-1b4a43?style=for-the-badge" alt="ESP-NOW">
+  <img src="https://img.shields.io/badge/ZigBee-1b4a43?style=for-the-badge&amp;logo=zigbee&amp;logoColor=f2b85c" alt="ZigBee">
+</p>
 
-| Project | What it is | Built with |
-|---|---|---|
-| [4×4 Matrix Multiplier](https://github.com/Mustafa-git05/Hardware-Verilog-Implementation-of-Matrix-Multiplication-Using-Control-and-Datapath-Architecture) | Multiplies two matrices in hardware in 148 clock cycles | Verilog, Quartus |
-| [MotorVault](https://github.com/Mustafa-git05/Motor-Vault-Database) | Car dealership database with a desktop app | Oracle SQL, Java |
-| [Mano's Computer Simulator](https://github.com/Mustafa-git05/Manos-Basic-Computer-Simulator-) | Runs machine code and shows every clock cycle | Python |
-| [Producer-Consumer](https://github.com/Mustafa-git05/Multithreaded-Producer-Consumer-Buffer) | Threads sharing work safely, with urgent items first | C, POSIX threads |
+**AI and data**
 
-## What these projects use
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-1b4a43?style=for-the-badge&amp;logo=pytorch&amp;logoColor=f2b85c" alt="PyTorch">
+  <img src="https://img.shields.io/badge/scikit--learn-1b4a43?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=f2b85c" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/pandas-1b4a43?style=for-the-badge&amp;logo=pandas&amp;logoColor=f2b85c" alt="pandas">
+  <img src="https://img.shields.io/badge/LangGraph-1b4a43?style=for-the-badge&amp;logo=langgraph&amp;logoColor=f2b85c" alt="LangGraph">
+</p>
 
-| Area | Used |
-|---|---|
-| **Languages** | C, C++, Python, Java, Verilog, SQL |
-| **Embedded** | STM32, ESP32, Arduino, FreeRTOS, ESP-NOW, ZigBee |
-| **AI and data** | PyTorch, scikit-learn, pandas, LangGraph |
-| **Tools** | Docker, FastAPI, Oracle Database, Quartus Prime |
+**Security**
+
+<p>
+  <img src="https://img.shields.io/badge/API%20security%20testing-1b4a43?style=for-the-badge" alt="API security testing">
+  <img src="https://img.shields.io/badge/OWASP%20API%20Top%2010-1b4a43?style=for-the-badge&amp;logo=owasp&amp;logoColor=f2b85c" alt="OWASP API Top 10">
+</p>
+
+**Hardware design**
+
+<p>
+  <img src="https://img.shields.io/badge/Quartus%20Prime-1b4a43?style=for-the-badge" alt="Quartus Prime">
+  <img src="https://img.shields.io/badge/Questa-1b4a43?style=for-the-badge" alt="Questa">
+  <img src="https://img.shields.io/badge/FPGA-1b4a43?style=for-the-badge" alt="FPGA">
+</p>
+
+**Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/Git-1b4a43?style=for-the-badge&amp;logo=git&amp;logoColor=f2b85c" alt="Git">
+  <img src="https://img.shields.io/badge/Docker-1b4a43?style=for-the-badge&amp;logo=docker&amp;logoColor=f2b85c" alt="Docker">
+  <img src="https://img.shields.io/badge/FastAPI-1b4a43?style=for-the-badge&amp;logo=fastapi&amp;logoColor=f2b85c" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Oracle%20Database-1b4a43?style=for-the-badge" alt="Oracle Database">
+</p>
 
 ## Get in touch
 
-I'm on [LinkedIn](https://www.linkedin.com/in/mustafa-al-abdullah).
+<a href="https://www.linkedin.com/in/mustafa-al-abdullah"><img src="https://img.shields.io/badge/LinkedIn-f2b85c?style=for-the-badge" alt="LinkedIn"></a>
+
+My pinned projects are just below.
