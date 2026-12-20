@@ -40,6 +40,8 @@ Hi, I'm Mustafa, a Computer Engineer. I'm interested in the full stack, from dev
   <img src="https://img.shields.io/badge/FreeRTOS-1b4a43?style=for-the-badge" alt="FreeRTOS">
   <img src="https://img.shields.io/badge/ESP--NOW-1b4a43?style=for-the-badge" alt="ESP-NOW">
   <img src="https://img.shields.io/badge/ZigBee-1b4a43?style=for-the-badge&amp;logo=zigbee&amp;logoColor=f2b85c" alt="ZigBee">
+  <img src="https://img.shields.io/badge/STM32CubeIDE-1b4a43?style=for-the-badge&amp;logo=stmicroelectronics&amp;logoColor=f2b85c" alt="STM32CubeIDE">
+  <img src="https://img.shields.io/badge/MPLAB-1b4a43?style=for-the-badge" alt="MPLAB">
 </p>
 
 **AI and data**
@@ -49,6 +51,10 @@ Hi, I'm Mustafa, a Computer Engineer. I'm interested in the full stack, from dev
   <img src="https://img.shields.io/badge/scikit--learn-1b4a43?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=f2b85c" alt="scikit-learn">
   <img src="https://img.shields.io/badge/pandas-1b4a43?style=for-the-badge&amp;logo=pandas&amp;logoColor=f2b85c" alt="pandas">
   <img src="https://img.shields.io/badge/LangGraph-1b4a43?style=for-the-badge&amp;logo=langgraph&amp;logoColor=f2b85c" alt="LangGraph">
+  <img src="https://img.shields.io/badge/ONNX-1b4a43?style=for-the-badge&amp;logo=onnx&amp;logoColor=f2b85c" alt="ONNX">
+  <img src="https://img.shields.io/badge/TensorRT-1b4a43?style=for-the-badge&amp;logo=nvidia&amp;logoColor=f2b85c" alt="TensorRT">
+  <img src="https://img.shields.io/badge/MediaPipe-1b4a43?style=for-the-badge&amp;logo=mediapipe&amp;logoColor=f2b85c" alt="MediaPipe">
+  <img src="https://img.shields.io/badge/Ollama-1b4a43?style=for-the-badge&amp;logo=ollama&amp;logoColor=f2b85c" alt="Ollama">
 </p>
 
 **Security**
@@ -68,9 +74,12 @@ Hi, I'm Mustafa, a Computer Engineer. I'm interested in the full stack, from dev
 **Hardware design**
 
 <p>
-  <img src="https://img.shields.io/badge/Quartus%20Prime-1b4a43?style=for-the-badge" alt="Quartus Prime">
+  <img src="https://img.shields.io/badge/Intel%20Quartus-1b4a43?style=for-the-badge&amp;logo=intel&amp;logoColor=f2b85c" alt="Intel Quartus">
   <img src="https://img.shields.io/badge/Questa-1b4a43?style=for-the-badge" alt="Questa">
   <img src="https://img.shields.io/badge/FPGA-1b4a43?style=for-the-badge" alt="FPGA">
+  <img src="https://img.shields.io/badge/Cadence%20Virtuoso-1b4a43?style=for-the-badge" alt="Cadence Virtuoso">
+  <img src="https://img.shields.io/badge/Logisim-1b4a43?style=for-the-badge" alt="Logisim">
+  <img src="https://img.shields.io/badge/ELVISmx-1b4a43?style=for-the-badge" alt="ELVISmx">
 </p>
 
 **Tools**
@@ -80,6 +89,10 @@ Hi, I'm Mustafa, a Computer Engineer. I'm interested in the full stack, from dev
   <img src="https://img.shields.io/badge/Docker-1b4a43?style=for-the-badge&amp;logo=docker&amp;logoColor=f2b85c" alt="Docker">
   <img src="https://img.shields.io/badge/FastAPI-1b4a43?style=for-the-badge&amp;logo=fastapi&amp;logoColor=f2b85c" alt="FastAPI">
   <img src="https://img.shields.io/badge/Oracle%20Database-1b4a43?style=for-the-badge" alt="Oracle Database">
+  <img src="https://img.shields.io/badge/Oracle%20SQL%20Developer-1b4a43?style=for-the-badge" alt="Oracle SQL Developer">
+  <img src="https://img.shields.io/badge/Oracle%20VirtualBox-1b4a43?style=for-the-badge&amp;logo=virtualbox&amp;logoColor=f2b85c" alt="Oracle VirtualBox">
+  <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1b4a43?style=for-the-badge&amp;logo=cisco&amp;logoColor=f2b85c" alt="Cisco Packet Tracer">
+  <img src="https://img.shields.io/badge/Gurobi-1b4a43?style=for-the-badge" alt="Gurobi">
 </p>
 
 ## Get in touch
