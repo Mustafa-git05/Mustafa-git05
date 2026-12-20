@@ -1,8 +1,15 @@
 <p align="center">
-  <img src="images/banner.svg" alt="Mustafa Al-Abdullah, Computer Engineer, Researcher and IEEE Member. Member of Tau Beta Pi, IEEE-HKN and Alpha Lambda Delta. A chip sends signals to embedded systems, AI, machine learning, security and hardware acceleration." width="100%">
+  <img src="images/banner.svg" alt="Mustafa Al-Abdullah. Computer Engineer, Researcher, IEEE Member. A chip sends signals to embedded systems, AI, machine learning, security, hardware acceleration and IoT." width="100%">
 </p>
 
-Hi, I'm Mustafa. I study Computer Engineering at the American University of Sharjah. I like working where software meets hardware, from microcontrollers and digital design to AI and security.
+<p align="center">
+  <b>Honor societies</b><br>
+  <a href="https://lnkd.in/p/dCXEPS24"><img src="https://img.shields.io/badge/Tau%20Beta%20Pi-1b4a43?style=for-the-badge" alt="Tau Beta Pi"></a>
+  <a href="https://lnkd.in/p/dFwuYxhZ"><img src="https://img.shields.io/badge/IEEE--HKN-1b4a43?style=for-the-badge" alt="IEEE-HKN"></a>
+  <a href="https://lnkd.in/p/d9JSaqmM"><img src="https://img.shields.io/badge/Alpha%20Lambda%20Delta-1b4a43?style=for-the-badge" alt="Alpha Lambda Delta"></a>
+</p>
+
+Hi, I'm Mustafa, a Computer Engineer. I'm interested in the full stack, from developing software to deploying it on the hardware it runs on.
 
 ## Tech stack
 
