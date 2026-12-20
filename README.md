@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.svg" alt="Mustafa Al-Abdullah, Computer Engineering student at AUS. A chip sends signals to embedded systems, AI, security and digital hardware." width="100%">
+  <img src="images/banner.svg" alt="Mustafa Al-Abdullah, Computer Engineer, Researcher and IEEE Member. Member of Tau Beta Pi, IEEE-HKN and Alpha Lambda Delta. A chip sends signals to embedded systems, AI, machine learning, security and hardware acceleration." width="100%">
 </p>
 
 Hi, I'm Mustafa. I study Computer Engineering at the American University of Sharjah. I like working where software meets hardware, from microcontrollers and digital design to AI and security.
