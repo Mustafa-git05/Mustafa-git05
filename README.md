@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.svg" alt="Mustafa Al-Abdullah, Computer Engineering student at AUS. A chip sends signals to embedded, AI, security and hardware." width="100%">
+  <img src="images/banner.svg" alt="Mustafa Al-Abdullah, Computer Engineering student at AUS. A chip sends signals to embedded systems, AI, security and digital hardware." width="100%">
 </p>
 
 Hi, I'm Mustafa. I study Computer Engineering at the American University of Sharjah. I like working where software meets hardware, from microcontrollers and digital design to AI and security.
@@ -47,8 +47,15 @@ Hi, I'm Mustafa. I study Computer Engineering at the American University of Shar
 **Security**
 
 <p>
-  <img src="https://img.shields.io/badge/API%20security%20testing-1b4a43?style=for-the-badge" alt="API security testing">
+  <img src="https://img.shields.io/badge/Burp%20Suite-1b4a43?style=for-the-badge&amp;logo=burpsuite&amp;logoColor=f2b85c" alt="Burp Suite">
+  <img src="https://img.shields.io/badge/Wireshark-1b4a43?style=for-the-badge&amp;logo=wireshark&amp;logoColor=f2b85c" alt="Wireshark">
+  <img src="https://img.shields.io/badge/Tenable%20SC-1b4a43?style=for-the-badge" alt="Tenable SC">
+  <img src="https://img.shields.io/badge/Nessus-1b4a43?style=for-the-badge" alt="Nessus">
+  <img src="https://img.shields.io/badge/Trend%20Micro%20DSM-1b4a43?style=for-the-badge&amp;logo=trendmicro&amp;logoColor=f2b85c" alt="Trend Micro DSM">
+  <img src="https://img.shields.io/badge/Zscaler-1b4a43?style=for-the-badge" alt="Zscaler">
+  <img src="https://img.shields.io/badge/Axonius-1b4a43?style=for-the-badge" alt="Axonius">
   <img src="https://img.shields.io/badge/OWASP%20API%20Top%2010-1b4a43?style=for-the-badge&amp;logo=owasp&amp;logoColor=f2b85c" alt="OWASP API Top 10">
+  <img src="https://img.shields.io/badge/API%20security%20testing-1b4a43?style=for-the-badge" alt="API security testing">
 </p>
 
 **Hardware design**
