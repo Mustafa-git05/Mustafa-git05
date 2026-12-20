@@ -9,12 +9,18 @@ Hi, I'm Mustafa. I study Computer Engineering at the American University of Shar
 **Languages**
 
 <p>
-  <img src="https://img.shields.io/badge/C-1b4a43?style=for-the-badge&amp;logo=c&amp;logoColor=f2b85c" alt="C">
-  <img src="https://img.shields.io/badge/C%2B%2B-1b4a43?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=f2b85c" alt="C++">
   <img src="https://img.shields.io/badge/Python-1b4a43?style=for-the-badge&amp;logo=python&amp;logoColor=f2b85c" alt="Python">
+  <img src="https://img.shields.io/badge/C%2B%2B-1b4a43?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=f2b85c" alt="C++">
+  <img src="https://img.shields.io/badge/C-1b4a43?style=for-the-badge&amp;logo=c&amp;logoColor=f2b85c" alt="C">
   <img src="https://img.shields.io/badge/Java-1b4a43?style=for-the-badge&amp;logo=openjdk&amp;logoColor=f2b85c" alt="Java">
-  <img src="https://img.shields.io/badge/Verilog-1b4a43?style=for-the-badge" alt="Verilog">
   <img src="https://img.shields.io/badge/SQL-1b4a43?style=for-the-badge" alt="SQL">
+  <img src="https://img.shields.io/badge/MATLAB-1b4a43?style=for-the-badge" alt="MATLAB">
+  <img src="https://img.shields.io/badge/Assembly-1b4a43?style=for-the-badge" alt="Assembly">
+  <img src="https://img.shields.io/badge/HTML-1b4a43?style=for-the-badge&amp;logo=html5&amp;logoColor=f2b85c" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-1b4a43?style=for-the-badge&amp;logo=css&amp;logoColor=f2b85c" alt="CSS">
+  <img src="https://img.shields.io/badge/Solidity-1b4a43?style=for-the-badge&amp;logo=solidity&amp;logoColor=f2b85c" alt="Solidity">
+  <img src="https://img.shields.io/badge/Verilog-1b4a43?style=for-the-badge" alt="Verilog">
+  <img src="https://img.shields.io/badge/PowerShell-1b4a43?style=for-the-badge" alt="PowerShell">
 </p>
 
 **Embedded**
